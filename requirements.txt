@@ -1,0 +1,7 @@
+numpy
+lxml
+sentence-transformers
+faiss-cpu
+ollama
+python-docx
+streamlit

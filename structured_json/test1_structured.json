@@ -1,0 +1,640 @@
+{
+  "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+  "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+  "sections": [
+    {
+      "section_id": "6d5e8765-c890-4c2e-bc84-9b9911964303",
+      "title": "Untitled Section",
+      "content": [
+        "DOCUMENT VERSION <X.X>",
+        "<date>",
+        "AUTHORS",
+        "DOCUMENT HISTORY",
+        "APPROVALS",
+        "Table of Contents",
+        "1.Introduction3",
+        "1.1Purpose of the document4",
+        "1.2Project Scope4",
+        "1.3Scope of the document4",
+        "1.4 Related documents4",
+        "1.5      Terms/Acronyms and Definitions4",
+        "1.6      Risks and Assumptions4",
+        "2.System/ Solution Overview5",
+        "2.1     Context Diagram/ Interface Diagram/ Data Flow Diagram, Application Screen Flow, Sitemap, Process Flow5",
+        "2.2     System Actors5",
+        "2.3  Dependencies and Change Impacts5",
+        "3.Functional Specifications5",
+        "3.1 <Title>6",
+        "4.System Configurations8",
+        "5.Other System Requirements/ Non-Functional Requirements9",
+        "6.Reporting Requirements9",
+        "7.Integration Requirements9",
+        "7.1Exception Handling/ Error Reporting9",
+        "8.Data Migration/ Conversion Requirements10",
+        "8.1Data Conversion Strategy10",
+        "8.2Data Conversion Preparation10",
+        "8.3Data Conversion Specifications10",
+        "9.References10",
+        "10.Open Issues10",
+        "Appendix10"
+      ],
+      "tables": [
+        [
+          [
+            "Name",
+            "Role",
+            "Department"
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        [
+          [
+            "Date",
+            "Version",
+            "Document Revision Description",
+            "Document Author"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ],
+        [
+          [
+            "Approval Date",
+            "Approved Version",
+            "Approver Role",
+            "Approver"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "35a5d9d2-a7d9-4026-8065-bf1d60f616ee",
+      "title": "Introduction",
+      "content": [
+        "< Identify and describe the business need or problem this document will address. Include background information here.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "aa2c0e71-7baa-4acf-a044-a0bb0f357054",
+      "title": "Purpose of the document",
+      "content": [
+        "< Describe what a Functional Specification Document is and its intended purpose for the audience.  Included below is a standard purpose of the FSD, but modify the description as needed.>",
+        "The Functional Specification Document is a document that provides detailed information on how the system solution will function and the requested behavior.  This document is created based on the high-level requirements identified in the Business Requirements Document and provides traceability on the functional specifications back to the business requirements.  Included in this document will be the detailed functional requirements including use cases, system inputs and outputs, process flows, diagrams, and mock ups."
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "f2c764e5-6eb7-4341-946e-5617ba7faa6f",
+      "title": "Project Scope",
+      "content": [
+        "<Describe the project scope that addresses the business need or problem.  Include high-level information on the solution>."
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "990ac4d0-f738-40f7-bf1a-574d6731d73e",
+      "title": "Scope of the document",
+      "content": [
+        "<If there are multiple FSDs created for the project, describe the specific scope that this document will address.  Sections 1.2 and 1.3 can be combined together>."
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "bebe47f6-ab1b-4d0a-a742-16dcccfa53d1",
+      "title": "1.4 Related documents",
+      "content": [
+        "<Add any related documentation that is relevant and related to the FSD. Some examples are the Project Charter, Business Requirements Document, etc.>."
+      ],
+      "tables": [
+        [
+          [
+            "Component",
+            "Name (with link to the document)",
+            "Description"
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "c5485643-d8c9-41a1-a0d2-0151d024cd64",
+      "title": "1.5      Terms/Acronyms and Definitions",
+      "content": [
+        "<State any terms and its definition that are described in the functional specifications.  Include any acronyms that are mentioned in the document.>"
+      ],
+      "tables": [
+        [
+          [
+            "Term/Acronym",
+            "Definition",
+            "Description"
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "9d70a710-89ad-45ab-8b49-361408900e1b",
+      "title": "1.6      Risks and Assumptions",
+      "content": [
+        "<List any assumed factors and identified risks that could affect the functional design of the system.  Included can be third-party or commercial components that will be used, issues around the operating environment, or any constraints.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "746b5822-da05-401c-a3f9-bd5d0b514769",
+      "title": "System/ Solution Overview",
+      "content": [
+        "<Provide a short description of the software and solution being specified and its purpose, including relevant benefits, objectives, and goals.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "1c342458-3655-4b3c-a2f2-beec576e2638",
+      "title": "2.1     Context Diagram/ Interface Diagram/ Data Flow Diagram, Application Screen Flow, Sitemap, Process Flow",
+      "content": [
+        "<Provide any appropriate graphical representations that are relevant to the system and project such as a context/interface/data flow diagram, application screen flow, site map, or process flow.  Add as many as needed.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "f06d45bd-28a6-4e3f-b40a-563c0a5a6cbf",
+      "title": "2.2     System Actors",
+      "content": [],
+      "tables": []
+    },
+    {
+      "section_id": "a61d3f9a-f311-478d-b2e5-0d194983ed50",
+      "title": "2.2.1     User Roles and Responsibilities / Authority Requirements",
+      "content": [],
+      "tables": [
+        [
+          [
+            "User/Role",
+            "Example",
+            "Frequency of Use",
+            "Security/Access, Features Used",
+            "Additional Notes"
+          ],
+          [
+            "<include the specified user/role such as Purchasing Manager, Dept Admin, Faculty, Student, etc>",
+            "<include examples of real people  in the role>",
+            "<describes how often they use the system. State Frequent, Occasional or Rare>",
+            "<describe the features of the system available for the role and any security/access permissions that should be stated>",
+            "<add any additional notes or supporting documentation as necessary>"
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "7e24a8c5-c832-46ca-9c50-48c282df0f2b",
+      "title": "2.3  Dependencies and Change Impacts",
+      "content": [],
+      "tables": []
+    },
+    {
+      "section_id": "e0567ad5-0dd4-462c-82a3-6beeac84b36e",
+      "title": "2.3.1      System Dependencies",
+      "content": [
+        "<List and identify any dependencies the proposed solution will have on other systems.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "c9651a63-a6ca-430c-a341-da74f0d44a2b",
+      "title": "2.3.2      Change Impacts",
+      "content": [
+        "<List and identify existing systems that will be impacted by the implementation of the proposed solution.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "d9bfe765-d4f9-45da-96ca-ae5630de0f61",
+      "title": "Functional Specifications",
+      "content": [
+        "<Start describing the specifications related to the overall system here. You may want to create a table/ index of all functionalities explained in the sections below and link them to the items below>",
+        "<If no separate reference/ traceability document is created for the project, use this section to map the business requirements, use cases, functional requirements and the test cases>",
+        "<Group your functional specifications as appropriate for your project. You may want to divide them by screens, functional areas, user role, JIRA tickets or high-level functions Vs detailed functions or any other way that works for your project>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "a5c5f98a-30c2-4fc1-b101-1485453278aa",
+      "title": "3.1 <Title>",
+      "content": [],
+      "tables": []
+    },
+    {
+      "section_id": "1322743e-13d8-4018-8393-c8fa2fcf139b",
+      "title": "3.1.1 Purpose/ Description",
+      "content": [
+        "<Include a high-level description and purpose of the specifications covered in the section.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "272dcd7c-7765-438f-84e8-791d24eae0a6",
+      "title": "3.1.2 Use case",
+      "content": [
+        "<Map the functional requirement to one or more use cases mentioned in the Business Requirements document. If the use case is not described in detail in the Business Requirements document, describe the use case here. This typically includes the element s in the following table.>"
+      ],
+      "tables": [
+        [
+          [
+            "UC-1",
+            "<Use case name>"
+          ],
+          [
+            "Primary Actor(s)",
+            "< primary actors that participate in this use case>"
+          ],
+          [
+            "Stakeholders and Interest",
+            "<One sentence describing other stakeholders>"
+          ],
+          [
+            "Trigger",
+            "<Condition/action that initiates/starts the use-case>"
+          ],
+          [
+            "Pre-conditions",
+            "<Condition assumed to be true before the first step>"
+          ],
+          [
+            "Post-conditions",
+            "<Condition after the use case is successfully executed >"
+          ],
+          [
+            "Main Success Scenario",
+            "<visit STARTING-POINTStepStepMake sure GOAL-ACHIEVED>"
+          ],
+          [
+            "Extensions",
+            "If Condition, then Alternative Steps<List any extended steps/ scenarios that occur, other than the main success scenario.>"
+          ],
+          [
+            "Priority",
+            "<indicate priority of high, medium or low)"
+          ],
+          [
+            "Special Requirements",
+            "<Any system related special requirements needed to fulfill the use case>"
+          ],
+          [
+            "Open Questions",
+            "<Notes and questions>"
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "a12562ee-cc13-4254-98a1-f18b2b41c0aa",
+      "title": "3.1.3 Mock-up",
+      "content": [
+        "<Provide the mock-up of the functionality or a mock-up of the entire page>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "444ce51c-0930-47c1-ac3d-5d42395631fb",
+      "title": "3.1.4  Functional Requirements",
+      "content": [
+        "<Describe the page level details that are not captured in section 3.1.5 below.  These may include any requirements related to Navigation Menu, Actions, transaction status, verification and validation requirements etc.",
+        "Make sure each specification has a reference number and is explained in the following format.>",
+        "<Note: Section 3.1.4 and section 3.1.5 may be combined if there are a few functionalities on a particular page>"
+      ],
+      "tables": [
+        [
+          [
+            "Spec ID",
+            "Specification Description",
+            "Business Rules/ Data Dependency"
+          ],
+          [
+            "<Specification Identifier>",
+            "<Short explanation of the specification>",
+            "<Any validation rules or business rules>"
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "83b4c514-cfdf-4ce2-b43a-0de5b7d4736b",
+      "title": "3.1.5 Field level specifications",
+      "content": [
+        "<Specify all the field data elements related to the functional requirement in both tables below.>",
+        "Form Elements:",
+        "Form Business Rules and Dependencies:",
+        "Buttons, Links and Icons:"
+      ],
+      "tables": [
+        [
+          [
+            "Call-out",
+            "Field Label",
+            "UI Control",
+            "Mand?",
+            "Editable",
+            "Data Type",
+            "Value Set",
+            "Default Value",
+            "Data Example",
+            "Data Source"
+          ],
+          [
+            "<mock-up reference>",
+            "<Label name>",
+            "<specify what UI control will be on screen>",
+            "<specify if field is mandatory>",
+            "<specify if field is editable>",
+            "<Specify the data type that will be used for this field>",
+            "<If value is from the set, specify the entire value set here>",
+            "<Specify if it should be defaulted to any value>",
+            "<Provide an example of the data>",
+            "<Specify the source of the data>"
+          ],
+          [
+            "Example: Call-out 1",
+            "User name",
+            "textbox",
+            "Yes",
+            "Yes",
+            "Alpha-numeric",
+            "none",
+            "NA",
+            "agujar",
+            "User entry"
+          ]
+        ],
+        [
+          [
+            "Field Label",
+            "Validation / Business Rules",
+            "Error Messages",
+            "Data Dependencies",
+            "Additional Info/ Notes"
+          ],
+          [
+            "<Label name>",
+            "<Specify the validation rules and/ or business rules applicable to the form element>",
+            "<List the error message that should be displayed and under what conditions>",
+            "<Specify if there are any date dependencies>",
+            "<Provide any additional information here>"
+          ],
+          [
+            "Example: User name",
+            "User name shall be a valid Stanford Sunet ID",
+            "For incorrect user name display on setFocusOff: \u201cPlease provide a valid user name\u201d",
+            "None",
+            "Access prohibited only to Stanford affiliates. For non-Stanford affiliates, check call-out 3.1"
+          ]
+        ],
+        [
+          [
+            "Button, Link, Icon Label",
+            "OnClick Event",
+            "Other Event",
+            "Visible",
+            "Enabled Vs Disabled",
+            "Navigate To",
+            "Validation",
+            "Dependencies"
+          ],
+          [
+            "<Button label name>",
+            "<Specify the operation that would be performed on an on-click event>",
+            "<Specify the operation that would be performed on other events>",
+            "<Specify default visibility of the button>",
+            "<Specify if button is enabled or disabled and the condition, if any>",
+            "<Specify the link where the page will be re-directed, if any>",
+            "<Specify the validation rules on operation of the button>",
+            "<Mention if there are any dependencies on other form elements and/ or buttons>"
+          ],
+          [
+            "Example: Submit",
+            "Verify if user name and password are correct. If yes, log the user into the system.",
+            "OnMouseHover display the following message: \u201cPlease provide your web-authentication details to sign in>",
+            "Yes, always",
+            "Disabled, by default.Enabled, after first key entered in either username or password field.",
+            "User Dashboard page",
+            "Verify if Username is a valid sunet ID and user name and password match with registry data.",
+            "Disable the New user functionality on subsequent pages if user logs in through this button."
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "492d2ce6-999d-45d4-8936-b366d0cab991",
+      "title": "System Configurations",
+      "content": [
+        "<Provide an overview of all the steps or the set ups required to configure an application/program. Also state the intent or purpose behind each set up or configuration. Discuss the possible alternatives, customizations, workaround\u2019s, conditions and dependencies in a particular configuration. In case of Oracle applications, please list all applicable BR100\u2019s or Application set up documents>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "6c6800fc-a12e-403b-9d59-4c45e3db2008",
+      "title": "Other System Requirements/ Non-Functional Requirements",
+      "content": [
+        "<This section is used in contrast with stated functional requirements to highlight the additional details on the quality related aspects as well as other behavioral aspects of a system. This section is used to capture the stakeholders\u2019 implicit expectations about how well the system will work under a given circumstance. Here you can  state the specific SLA\u2019s related to system response times (Data search and retrieval), Performance needs and metrics, Latencies in a particular timeframe or during high volume transactions, System failures and recovery management, Security levels and accessibility constraints, Data Backup and archiving Capabilities, Legal compliance needs etc. The broader definition of the term \u2018system\u2019 also includes integrations with all types of Mobile platforms, Mobile devices, Tablets and Smart phones.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "1efdc66a-807d-4895-a3a2-5ec8de717e9d",
+      "title": "Reporting Requirements",
+      "content": [
+        "<This section is used to capture the reporting needs, including but not limited to the scope and format of the report, data elements and contents required on the report, file types and extraction mechanisms, user base and accessibility levels, frequency of report extractions etc. Also provide the mock up of the report if needed.  If necessary, create a separate document for reporting requirements.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "5285a5ba-935f-4714-a69c-97a7326f16ca",
+      "title": "Integration Requirements",
+      "content": [
+        "<Identify the integration needs and state all required interfaces with anything external to this solution including hardware, software, and users. Include Architectural overview diagrams, high level data flow diagrams, table structures and schema, interface protocols, API\u2019s, Error conditions, Error validations and messaging needs, Auto processing requirements etc. You can optionally state hardware and software dependencies, Upgrade requirements, compatibility issues with existing frameworks and solutions, etc>",
+        "(Data Flow Diagrams, Interface Diagrams \u2013 if necessary)"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "cac9cd10-51cb-41cb-acc1-ff1c6b1df956",
+      "title": "Exception Handling/ Error Reporting",
+      "content": [
+        "<This is where you can explain the error conditions/Exceptions that normally happen in Interfaces or cross flow system integrations. Explain the nature of exception, Error Id, Root cause of the error and also the strategy to handle the scenario. You can also indicate if there are any concurrent programs designed to automatically handle the error records or error conditions. State if there are any error reports generated or notifications utilized to alarm the support teams and system Administrators during the interface failures or outages>"
+      ],
+      "tables": [
+        [
+          [
+            "Exception/ Error ID",
+            "Error",
+            "Cause",
+            "Solution Strategy"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "b06b43ef-8d45-4e01-bd14-0de95c1491f7",
+      "title": "Data Migration/ Conversion Requirements",
+      "content": [
+        "<Explain in brief the data conversion plan. Provide full identifying information for the automated system, application, or situation for which the Data Conversion Plan applies. Describe briefly any assumptions, constraints or risks regarding the data conversion effort. (Provide details in section 1.6)>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "1f923077-7d8e-4cb7-955e-c7daa30bc362",
+      "title": "Data Conversion Strategy",
+      "content": [
+        "<Include the overall strategy for the Data Conversion. This includes how and when you will perform the conversion - the approach used to extract, transform and load data during the conversion process, the conversion schedule, and test plan for testing the converted data.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "e9e4d26d-4927-436f-b2e2-cd6de602a5ea",
+      "title": "Data Conversion Preparation",
+      "content": [
+        "<Provide details on any prerequisites necessary for the conversion. Discuss the backup strategy, restoration process in case the conversion fails.>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "d023e1cb-70bf-4b08-8476-8ac4c61f8286",
+      "title": "Data Conversion Specifications",
+      "content": [],
+      "tables": [
+        [
+          [
+            "Source",
+            "Source Data Element",
+            "Target",
+            "Target Data Element",
+            "Conversion Rules",
+            "Notes"
+          ],
+          [
+            "<Source location>",
+            "<Source Data Element Identifier >",
+            "<Target location>",
+            "<Target Data Element Identifier>",
+            "<Describe rules for Data conversion>",
+            "<Additional notes>"
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "b2fbacd4-0680-440a-b685-0a5073347156",
+      "title": "References",
+      "content": [
+        "<List all references to external material used as background information or knowledge for the FSD. Examples may include a compliancy website, Stanford website, etc>"
+      ],
+      "tables": []
+    },
+    {
+      "section_id": "6a61657b-6d78-498e-a68b-34243e161e1b",
+      "title": "Open Issues",
+      "content": [],
+      "tables": [
+        [
+          [
+            "Issue ID",
+            "Issue",
+            "Raised By",
+            "Raised On",
+            "Solution/ Decision",
+            "Resolved By",
+            "Resolved On",
+            "Status"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "section_id": "2992318e-fa1e-474e-8bfb-c483aa4bc0d9",
+      "title": "Appendix",
+      "content": [],
+      "tables": []
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+[
+  {
+    "chunk_id": "b710be31-eb11-40c8-88b6-da5c4da4c8ce",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Untitled Section",
+    "text": "DOCUMENT VERSION <X.X> <date> AUTHORS DOCUMENT HISTORY APPROVALS Table of Contents 1.Introduction3 1.1Purpose of the document4 1.2Project Scope4 1.3Scope of the document4 1.4 Related documents4 1.5      Terms/Acronyms and Definitions4 1.6      Risks and Assumptions4 2.System/ Solution Overview5 2.1     Context Diagram/ Interface Diagram/ Data Flow Diagram, Application Screen Flow, Sitemap, Process Flow5 2.2     System Actors5 2.3  Dependencies and Change Impacts5 3.Functional Specifications5 3.1"
+  },
+  {
+    "chunk_id": "f35bf25a-622c-42e7-82b5-1c1385be73cd",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Untitled Section",
+    "text": " <Title>6 4.System Configurations8 5.Other System Requirements/ Non-Functional Requirements9 6.Reporting Requirements9 7.Integration Requirements9 7.1Exception Handling/ Error Reporting9 8.Data Migration/ Conversion Requirements10 8.1Data Conversion Strategy10 8.2Data Conversion Preparation10 8.3Data Conversion Specifications10 9.References10 10.Open Issues10 Appendix10 Name | Role | Department  |  |  Date | Version | Document Revision Description | Document Author  |  |  |   |  |  |   |  |  |  "
+  },
+  {
+    "chunk_id": "a2488382-9646-4c64-b080-329ce5ae0ef0",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Untitled Section",
+    "text": " |  |  |   |  |  |  Approval Date | Approved Version | Approver Role | Approver  |  |  |   |  |  |   |  |  |   |  |  | "
+  },
+  {
+    "chunk_id": "de50892e-33f7-41f3-b39f-499e1499fcec",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Introduction",
+    "text": "< Identify and describe the business need or problem this document will address. Include background information here.>"
+  },
+  {
+    "chunk_id": "44cc8ef4-6374-4590-8b79-c78a690afdd1",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Purpose of the document",
+    "text": "< Describe what a Functional Specification Document is and its intended purpose for the audience.  Included below is a standard purpose of the FSD, but modify the description as needed.> The Functional Specification Document is a document that provides detailed information on how the system solution will function and the requested behavior.  This document is created based on the high-level requirements identified in the Business Requirements Document and provides traceability on the functional s"
+  },
+  {
+    "chunk_id": "dff06314-7e51-49a1-a771-bee69aacbd56",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Purpose of the document",
+    "text": "pecifications back to the business requirements.  Included in this document will be the detailed functional requirements including use cases, system inputs and outputs, process flows, diagrams, and mock ups."
+  },
+  {
+    "chunk_id": "7f28c76a-25d3-4782-aeaf-218134d492d1",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Project Scope",
+    "text": "<Describe the project scope that addresses the business need or problem.  Include high-level information on the solution>."
+  },
+  {
+    "chunk_id": "a6219d6d-3f98-490f-9083-44e7dffeea00",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Scope of the document",
+    "text": "<If there are multiple FSDs created for the project, describe the specific scope that this document will address.  Sections 1.2 and 1.3 can be combined together>."
+  },
+  {
+    "chunk_id": "ce35cb1b-c454-48ca-9baf-c8892483a2c6",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "1.4 Related documents",
+    "text": "<Add any related documentation that is relevant and related to the FSD. Some examples are the Project Charter, Business Requirements Document, etc.>. Component | Name (with link to the document) | Description  |  | "
+  },
+  {
+    "chunk_id": "65974faf-d1f2-4f3a-bcb2-97e5c3cdf7b8",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "1.5      Terms/Acronyms and Definitions",
+    "text": "<State any terms and its definition that are described in the functional specifications.  Include any acronyms that are mentioned in the document.> Term/Acronym | Definition | Description  |  | "
+  },
+  {
+    "chunk_id": "a607eaae-6e6a-4e30-a2aa-2d8af088de20",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "1.6      Risks and Assumptions",
+    "text": "<List any assumed factors and identified risks that could affect the functional design of the system.  Included can be third-party or commercial components that will be used, issues around the operating environment, or any constraints.>"
+  },
+  {
+    "chunk_id": "02d07434-2653-4f61-89c5-f5983a21af2b",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "System/ Solution Overview",
+    "text": "<Provide a short description of the software and solution being specified and its purpose, including relevant benefits, objectives, and goals.>"
+  },
+  {
+    "chunk_id": "8ff6f55d-9dcd-4aae-97f1-21937df6ef8f",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "2.1     Context Diagram/ Interface Diagram/ Data Flow Diagram, Application Screen Flow, Sitemap, Process Flow",
+    "text": "<Provide any appropriate graphical representations that are relevant to the system and project such as a context/interface/data flow diagram, application screen flow, site map, or process flow.  Add as many as needed.>"
+  },
+  {
+    "chunk_id": "18589f11-8de2-445a-9490-fdbde1d199e5",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "2.2.1     User Roles and Responsibilities / Authority Requirements",
+    "text": " User/Role | Example | Frequency of Use | Security/Access, Features Used | Additional Notes <include the specified user/role such as Purchasing Manager, Dept Admin, Faculty, Student, etc> | <include examples of real people  in the role> | <describes how often they use the system. State Frequent, Occasional or Rare> | <describe the features of the system available for the role and any security/access permissions that should be stated> | <add any additional notes or supporting documentation as nec"
+  },
+  {
+    "chunk_id": "8af305bf-5814-4504-9237-45cb36d4efaf",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "2.2.1     User Roles and Responsibilities / Authority Requirements",
+    "text": "essary>"
+  },
+  {
+    "chunk_id": "4a96b56d-84c9-4d26-8eba-48b6bbfd16a0",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "2.3.1      System Dependencies",
+    "text": "<List and identify any dependencies the proposed solution will have on other systems.>"
+  },
+  {
+    "chunk_id": "e749c40e-e79a-498c-8fe6-7d60ae2d1966",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "2.3.2      Change Impacts",
+    "text": "<List and identify existing systems that will be impacted by the implementation of the proposed solution.>"
+  },
+  {
+    "chunk_id": "4d8d27b8-09fe-4407-af7d-f000392dff6f",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Functional Specifications",
+    "text": "<Start describing the specifications related to the overall system here. You may want to create a table/ index of all functionalities explained in the sections below and link them to the items below> <If no separate reference/ traceability document is created for the project, use this section to map the business requirements, use cases, functional requirements and the test cases> <Group your functional specifications as appropriate for your project. You may want to divide them by screens, functi"
+  },
+  {
+    "chunk_id": "3df56da0-cb3f-43af-b432-b91dbcdf679d",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Functional Specifications",
+    "text": "onal areas, user role, JIRA tickets or high-level functions Vs detailed functions or any other way that works for your project>"
+  },
+  {
+    "chunk_id": "ff9b8c44-09b9-4ec2-b249-7253fbe0bd71",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.1 Purpose/ Description",
+    "text": "<Include a high-level description and purpose of the specifications covered in the section.>"
+  },
+  {
+    "chunk_id": "80fff5ae-9d54-4bd9-8d70-4a528016528b",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.2 Use case",
+    "text": "<Map the functional requirement to one or more use cases mentioned in the Business Requirements document. If the use case is not described in detail in the Business Requirements document, describe the use case here. This typically includes the element s in the following table.> UC-1 | <Use case name> Primary Actor(s) | < primary actors that participate in this use case> Stakeholders and Interest | <One sentence describing other stakeholders> Trigger | <Condition/action that initiates/starts the "
+  },
+  {
+    "chunk_id": "c7d0d9af-e646-443d-894d-33aac217c7b2",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.2 Use case",
+    "text": "use-case> Pre-conditions | <Condition assumed to be true before the first step> Post-conditions | <Condition after the use case is successfully executed > Main Success Scenario | <visit STARTING-POINTStepStepMake sure GOAL-ACHIEVED> Extensions | If Condition, then Alternative Steps<List any extended steps/ scenarios that occur, other than the main success scenario.> Priority | <indicate priority of high, medium or low) Special Requirements | <Any system related special requirements needed to ful"
+  },
+  {
+    "chunk_id": "fc57281a-7779-46ed-b1e2-0b9adaf0d4f7",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.2 Use case",
+    "text": "fill the use case> Open Questions | <Notes and questions>"
+  },
+  {
+    "chunk_id": "d6e7eb1d-c656-4f74-a011-e4c3f27ba9be",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.3 Mock-up",
+    "text": "<Provide the mock-up of the functionality or a mock-up of the entire page>"
+  },
+  {
+    "chunk_id": "26dbecde-39e1-4bed-8bbe-6e06a8de9a0b",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.4  Functional Requirements",
+    "text": "<Describe the page level details that are not captured in section 3.1.5 below.  These may include any requirements related to Navigation Menu, Actions, transaction status, verification and validation requirements etc. Make sure each specification has a reference number and is explained in the following format.> <Note: Section 3.1.4 and section 3.1.5 may be combined if there are a few functionalities on a particular page> Spec ID | Specification Description | Business Rules/ Data Dependency <Spec"
+  },
+  {
+    "chunk_id": "923b7858-65de-4a09-a616-14a781253023",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.4  Functional Requirements",
+    "text": "ification Identifier> | <Short explanation of the specification> | <Any validation rules or business rules>"
+  },
+  {
+    "chunk_id": "f7a4f4fe-8139-4954-94ec-b0be41df54ca",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.5 Field level specifications",
+    "text": "<Specify all the field data elements related to the functional requirement in both tables below.> Form Elements: Form Business Rules and Dependencies: Buttons, Links and Icons: Call-out | Field Label | UI Control | Mand? | Editable | Data Type | Value Set | Default Value | Data Example | Data Source <mock-up reference> | <Label name> | <specify what UI control will be on screen> | <specify if field is mandatory> | <specify if field is editable> | <Specify the data type that will be used for this"
+  },
+  {
+    "chunk_id": "093f4257-ac39-4713-98d9-004e9d2aa043",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.5 Field level specifications",
+    "text": " field> | <If value is from the set, specify the entire value set here> | <Specify if it should be defaulted to any value> | <Provide an example of the data> | <Specify the source of the data> Example: Call-out 1 | User name | textbox | Yes | Yes | Alpha-numeric | none | NA | agujar | User entry Field Label | Validation / Business Rules | Error Messages | Data Dependencies | Additional Info/ Notes <Label name> | <Specify the validation rules and/ or business rules applicable to the form element>"
+  },
+  {
+    "chunk_id": "0a2cdccc-a2f9-4f62-9087-a870c0a97c54",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.5 Field level specifications",
+    "text": " | <List the error message that should be displayed and under what conditions> | <Specify if there are any date dependencies> | <Provide any additional information here> Example: User name | User name shall be a valid Stanford Sunet ID | For incorrect user name display on setFocusOff: \u201cPlease provide a valid user name\u201d | None | Access prohibited only to Stanford affiliates. For non-Stanford affiliates, check call-out 3.1 Button, Link, Icon Label | OnClick Event | Other Event | Visible | Enabled "
+  },
+  {
+    "chunk_id": "221caeab-bb8d-4410-a02b-48697e85c75a",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.5 Field level specifications",
+    "text": "Vs Disabled | Navigate To | Validation | Dependencies <Button label name> | <Specify the operation that would be performed on an on-click event> | <Specify the operation that would be performed on other events> | <Specify default visibility of the button> | <Specify if button is enabled or disabled and the condition, if any> | <Specify the link where the page will be re-directed, if any> | <Specify the validation rules on operation of the button> | <Mention if there are any dependencies on other"
+  },
+  {
+    "chunk_id": "76ba0fc4-13cf-4763-852c-b0f7ce3fde30",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.5 Field level specifications",
+    "text": " form elements and/ or buttons> Example: Submit | Verify if user name and password are correct. If yes, log the user into the system. | OnMouseHover display the following message: \u201cPlease provide your web-authentication details to sign in> | Yes, always | Disabled, by default.Enabled, after first key entered in either username or password field. | User Dashboard page | Verify if Username is a valid sunet ID and user name and password match with registry data. | Disable the New user functionality"
+  },
+  {
+    "chunk_id": "a55ca5f3-478b-483d-9b31-eb44567010df",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "3.1.5 Field level specifications",
+    "text": " on subsequent pages if user logs in through this button."
+  },
+  {
+    "chunk_id": "ac3ada70-b295-4b18-b3b5-7b90fd8321cb",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "System Configurations",
+    "text": "<Provide an overview of all the steps or the set ups required to configure an application/program. Also state the intent or purpose behind each set up or configuration. Discuss the possible alternatives, customizations, workaround\u2019s, conditions and dependencies in a particular configuration. In case of Oracle applications, please list all applicable BR100\u2019s or Application set up documents>"
+  },
+  {
+    "chunk_id": "4379c6be-3713-4216-b8a5-fd58525e5e42",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Other System Requirements/ Non-Functional Requirements",
+    "text": "<This section is used in contrast with stated functional requirements to highlight the additional details on the quality related aspects as well as other behavioral aspects of a system. This section is used to capture the stakeholders\u2019 implicit expectations about how well the system will work under a given circumstance. Here you can  state the specific SLA\u2019s related to system response times (Data search and retrieval), Performance needs and metrics, Latencies in a particular timeframe or during "
+  },
+  {
+    "chunk_id": "a958c31e-ad67-467e-b154-241d43b346f5",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Other System Requirements/ Non-Functional Requirements",
+    "text": "high volume transactions, System failures and recovery management, Security levels and accessibility constraints, Data Backup and archiving Capabilities, Legal compliance needs etc. The broader definition of the term \u2018system\u2019 also includes integrations with all types of Mobile platforms, Mobile devices, Tablets and Smart phones.>"
+  },
+  {
+    "chunk_id": "2c1b7a9d-ca8b-4f04-ab6b-0b24318446bd",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Reporting Requirements",
+    "text": "<This section is used to capture the reporting needs, including but not limited to the scope and format of the report, data elements and contents required on the report, file types and extraction mechanisms, user base and accessibility levels, frequency of report extractions etc. Also provide the mock up of the report if needed.  If necessary, create a separate document for reporting requirements.>"
+  },
+  {
+    "chunk_id": "598423b5-40f2-4dd6-9a29-0ee7863e4efc",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Integration Requirements",
+    "text": "<Identify the integration needs and state all required interfaces with anything external to this solution including hardware, software, and users. Include Architectural overview diagrams, high level data flow diagrams, table structures and schema, interface protocols, API\u2019s, Error conditions, Error validations and messaging needs, Auto processing requirements etc. You can optionally state hardware and software dependencies, Upgrade requirements, compatibility issues with existing frameworks and "
+  },
+  {
+    "chunk_id": "c7ac7732-3345-4359-ac34-3c237e46cba9",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Integration Requirements",
+    "text": "solutions, etc> (Data Flow Diagrams, Interface Diagrams \u2013 if necessary)"
+  },
+  {
+    "chunk_id": "11163311-56ce-4945-9406-ad0b00a46cc6",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Exception Handling/ Error Reporting",
+    "text": "<This is where you can explain the error conditions/Exceptions that normally happen in Interfaces or cross flow system integrations. Explain the nature of exception, Error Id, Root cause of the error and also the strategy to handle the scenario. You can also indicate if there are any concurrent programs designed to automatically handle the error records or error conditions. State if there are any error reports generated or notifications utilized to alarm the support teams and system Administrato"
+  },
+  {
+    "chunk_id": "80d246cf-86ae-4293-a1c4-a25a8ba45964",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Exception Handling/ Error Reporting",
+    "text": "rs during the interface failures or outages> Exception/ Error ID | Error | Cause | Solution Strategy  |  |  | "
+  },
+  {
+    "chunk_id": "996eeb9d-7047-44f1-996d-e8b7d8e3f024",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Data Migration/ Conversion Requirements",
+    "text": "<Explain in brief the data conversion plan. Provide full identifying information for the automated system, application, or situation for which the Data Conversion Plan applies. Describe briefly any assumptions, constraints or risks regarding the data conversion effort. (Provide details in section 1.6)>"
+  },
+  {
+    "chunk_id": "990ca733-4bbe-4f56-945d-345fa1f07022",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Data Conversion Strategy",
+    "text": "<Include the overall strategy for the Data Conversion. This includes how and when you will perform the conversion - the approach used to extract, transform and load data during the conversion process, the conversion schedule, and test plan for testing the converted data.>"
+  },
+  {
+    "chunk_id": "8cb38f47-ad53-43e6-8d61-f82f42f12862",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Data Conversion Preparation",
+    "text": "<Provide details on any prerequisites necessary for the conversion. Discuss the backup strategy, restoration process in case the conversion fails.>"
+  },
+  {
+    "chunk_id": "428d60b7-39d2-4006-aa29-192453d54c43",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Data Conversion Specifications",
+    "text": " Source | Source Data Element | Target | Target Data Element | Conversion Rules | Notes <Source location> | <Source Data Element Identifier > | <Target location> | <Target Data Element Identifier> | <Describe rules for Data conversion> | <Additional notes>"
+  },
+  {
+    "chunk_id": "f3090f7b-a3e0-483e-810e-16a1b86d61d2",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "References",
+    "text": "<List all references to external material used as background information or knowledge for the FSD. Examples may include a compliancy website, Stanford website, etc>"
+  },
+  {
+    "chunk_id": "07629800-fdc8-45ba-aeac-6a80491cbe77",
+    "document_id": "e489ac8d-27eb-4bee-996c-fb91aa5d8c14",
+    "file_name": "C:\\Users\\chand\\Desktop\\SAP\\uploads\\test1.docx",
+    "section_title": "Open Issues",
+    "text": " Issue ID | Issue | Raised By | Raised On | Solution/ Decision | Resolved By | Resolved On | Status  |  |  |  |  |  |  | "
+  }
+]
